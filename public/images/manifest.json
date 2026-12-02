@@ -1,0 +1,191 @@
+{
+  "school": {
+    "render-01.jpg": {
+      "width": 1280,
+      "height": 720,
+      "source": "photo_1_2026-12-02_23-42-04.jpg"
+    },
+    "render-02.jpg": {
+      "width": 1280,
+      "height": 720,
+      "source": "photo_2_2026-12-02_23-42-04.jpg"
+    },
+    "render-03.jpg": {
+      "width": 1280,
+      "height": 720,
+      "source": "photo_3_2026-12-02_23-42-04.jpg"
+    },
+    "render-04.jpg": {
+      "width": 1280,
+      "height": 720,
+      "source": "photo_4_2026-12-02_23-42-04.jpg"
+    },
+    "render-05.jpg": {
+      "width": 1280,
+      "height": 720,
+      "source": "photo_5_2026-12-02_23-42-04.jpg"
+    },
+    "render-06.jpg": {
+      "width": 1280,
+      "height": 720,
+      "source": "photo_6_2026-12-02_23-42-04.jpg"
+    },
+    "render-07.jpg": {
+      "width": 1280,
+      "height": 720,
+      "source": "photo_7_2026-12-02_23-42-04.jpg"
+    },
+    "render-08.jpg": {
+      "width": 1280,
+      "height": 720,
+      "source": "photo_8_2026-12-02_23-42-04.jpg"
+    },
+    "render-09.jpg": {
+      "width": 1280,
+      "height": 720,
+      "source": "photo_9_2026-12-02_23-42-04.jpg"
+    },
+    "render-10.jpg": {
+      "width": 1280,
+      "height": 720,
+      "source": "photo_10_2026-12-02_23-42-04.jpg"
+    },
+    "render-11.jpg": {
+      "width": 1280,
+      "height": 720,
+      "source": "photo_11_2026-12-02_23-42-04.jpg"
+    },
+    "render-12.jpg": {
+      "width": 1280,
+      "height": 720,
+      "source": "photo_12_2026-12-02_23-42-04.jpg"
+    },
+    "drawing-site-context.jpg": {
+      "width": 2520,
+      "height": 1010,
+      "source": "\u0627\u0644\u0628\u0648\u0633\u062a\u0631.pdf"
+    },
+    "drawing-site-plan.jpg": {
+      "width": 2600,
+      "height": 1208,
+      "source": "\u0627\u0644\u0628\u0648\u0633\u062a\u0631.pdf"
+    },
+    "drawing-ground-floor.jpg": {
+      "width": 2600,
+      "height": 965,
+      "source": "\u0627\u0644\u0628\u0648\u0633\u062a\u0631.pdf"
+    },
+    "drawing-elevation-north.jpg": {
+      "width": 2600,
+      "height": 112,
+      "source": "\u0627\u0644\u0628\u0648\u0633\u062a\u0631.pdf"
+    },
+    "drawing-section-aa.jpg": {
+      "width": 2600,
+      "height": 119,
+      "source": "\u0627\u0644\u0628\u0648\u0633\u062a\u0631.pdf"
+    },
+    "drawing-elevation-side.jpg": {
+      "width": 2600,
+      "height": 312,
+      "source": "\u0627\u0644\u0628\u0648\u0633\u062a\u0631.pdf"
+    },
+    "drawing-section-bb.jpg": {
+      "width": 2600,
+      "height": 333,
+      "source": "\u0627\u0644\u0628\u0648\u0633\u062a\u0631.pdf"
+    }
+  },
+  "conference": {
+    "render-02.jpg": {
+      "width": 2400,
+      "height": 1350,
+      "source": "Image2.png"
+    },
+    "render-03.jpg": {
+      "width": 2400,
+      "height": 1350,
+      "source": "Image3.png"
+    },
+    "render-04.jpg": {
+      "width": 2400,
+      "height": 1350,
+      "source": "Image4.png"
+    },
+    "render-05.jpg": {
+      "width": 2400,
+      "height": 1350,
+      "source": "Image5.png"
+    },
+    "render-06.jpg": {
+      "width": 2400,
+      "height": 1350,
+      "source": "Image6.png"
+    },
+    "render-07.jpg": {
+      "width": 2400,
+      "height": 1350,
+      "source": "Image7.png"
+    },
+    "render-08.jpg": {
+      "width": 2400,
+      "height": 1350,
+      "source": "Image8.png"
+    },
+    "render-09.jpg": {
+      "width": 2400,
+      "height": 1350,
+      "source": "Image9.png"
+    },
+    "diagram-massing.png": {
+      "width": 2036,
+      "height": 640,
+      "source": "15.pdf"
+    },
+    "diagram-site-context.png": {
+      "width": 744,
+      "height": 551,
+      "source": "15.pdf"
+    },
+    "diagram-sun-path.png": {
+      "width": 478,
+      "height": 491,
+      "source": "15.pdf"
+    },
+    "drawing-ground-floor.png": {
+      "width": 1979,
+      "height": 1482,
+      "source": "15.pdf"
+    },
+    "drawing-site-plan.png": {
+      "width": 1763,
+      "height": 1878,
+      "source": "15.pdf"
+    },
+    "drawing-section-aa.png": {
+      "width": 1840,
+      "height": 279,
+      "source": "15.pdf"
+    },
+    "drawing-section-bb.png": {
+      "width": 2400,
+      "height": 252,
+      "source": "15.pdf"
+    },
+    "drawing-elevation-north.png": {
+      "width": 2400,
+      "height": 211,
+      "source": "15.pdf"
+    },
+    "drawing-elevation-east.png": {
+      "width": 1714,
+      "height": 225,
+      "source": "15.pdf"
+    },
+    "diagram-axonometric.png": {
+      "width": 1004,
+      "height": 532,
+      "source": "15.pdf"
+    }
+  }
+}
